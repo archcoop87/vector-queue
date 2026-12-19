@@ -10,3 +10,4 @@ a { color: inherit; text-underline-offset: 3px; }
 .container { max-width: 720px; margin: 0 auto; padding: 1.5rem; }
 @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #eee; } }
 /* rev 11 (2026-12-15): tidy options (check=111ms, ref=dd04) */
+/* rev 13 (2026-12-19): fix config (check=22ms, ref=c0f0) */
