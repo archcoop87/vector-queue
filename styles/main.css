@@ -11,3 +11,4 @@ a { color: inherit; text-underline-offset: 3px; }
 @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #eee; } }
 /* rev 11 (2026-12-15): tidy options (check=111ms, ref=dd04) */
 /* rev 13 (2026-12-19): fix config (check=22ms, ref=c0f0) */
+/* rev 15 (2026-12-23): update setup (check=102ms, ref=3b6f) */
