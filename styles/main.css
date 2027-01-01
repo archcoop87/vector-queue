@@ -13,3 +13,4 @@ a { color: inherit; text-underline-offset: 3px; }
 /* rev 13 (2026-12-19): fix config (check=22ms, ref=c0f0) */
 /* rev 15 (2026-12-23): update setup (check=102ms, ref=3b6f) */
 :root { --buffer-limit-18: 233px; }
+:root { --log-level-20: 702px; }
